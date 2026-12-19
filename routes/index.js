@@ -8,17 +8,29 @@ router.get('/', function(req, res, next) {
 
 /* GET чёрная матовая. */
 router.get('/black', function(req, res, next) {
-  res.send("<h1>Страница «Чёрная матовая»</h1>");
+  res.render('zippo', {
+    title: 'Чёрная матовая',
+    picture: '/images/black.png',
+    desc: 'Зажигалка Zippo с матовым корпусом и логотипом на крышке. Не скользит в руке и не собирает отпечатки.'
+  });
 });
 
 /* GET латунная. */
 router.get('/brass', function(req, res, next) {
-  res.send("<h1>Страница «Латунная»</h1>");
+  res.render('zippo', {
+    title: 'Латунная',
+    picture: '/images/brass.png',
+    desc: 'Латунный корпус с линиями на углах. Со временем темнеет и покрывается патиной.'
+  });
 });
 
 /* GET хромированная. */
 router.get('/chrome', function(req, res, next) {
-  res.send("<h1>Страница «Хромированная»</h1>");
+  res.render('zippo', {
+    title: 'Хромированная',
+    picture: '/images/chrome.png',
+    desc: 'Зеркальная полировка по стальному корпусу. Отражает свет и собирает отпечатки.'
+  });
 });
 
 module.exports = router;
